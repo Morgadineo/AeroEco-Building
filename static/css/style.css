@@ -44,6 +44,14 @@ header {
     box-shadow: 0 4px 18px rgba(38, 139, 180, 0.08);
 }
 nav { height: 78px; display: flex; justify-content: space-between; align-items: center; }
+.meu-video {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+}
 .logo { font-family: 'Nunito', sans-serif; font-size: 27px; font-weight: 900; letter-spacing: -1.2px; color: var(--blue-deep); }
 .logo span { color: var(--green-dark); }
 .nav-links { display: flex; align-items: center; gap: 30px; list-style: none; color: var(--muted); font-size: 14px; font-weight: 800; }
