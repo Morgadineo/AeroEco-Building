@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087ccB">
+  <meta name="description" content="Aero EcoTech — aprenda, explore e preserve o planeta.">
+  <title>Aero EcoTech | Aprenda. Explore. Preserve.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Vídeo fixo: fica atrás de todo o conteúdo enquanto a página rola. -->
+  <div class="video-background" aria-hidden="true">
+    <video class="background-video" autoplay muted loop playsinline poster="poster.jpg">
+      <source src="background.mp4" type="video/mp4">
+    </video>
+    <div class="video-tint"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Aero EcoTech, início">
+      <span class="brand-mark">✦</span> Aero<span>EcoTech</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#pilares">Pilares</a>
+      <a href="#explorar">Explorar</a>
+      <a href="#missao">Missão</a>
+    </nav>
+    <button class="music-button" id="musicButton" type="button" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span id="musicLabel">Ativar música</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="screen hero" id="inicio">
+      <div class="hero-copy glass-panel">
+        <p class="eyebrow"><span class="live-dot"></span> UM FUTURO MAIS CONSCIENTE</p>
+        <h1>O planeta é a nossa casa. <span>O futuro está em nossas mãos.</span></h1>
+        <p class="hero-description">Explore ideias, descubra soluções e veja como pequenas atitudes podem criar grandes transformações.</p>
+        <a class="primary-button" href="#sobre">Começar a explorar <span>↓</span></a>
+      </div>
+      <div class="scroll-cue"><span></span> ROLE PARA DESCOBRIR</div>
+      <div class="hero-bubble bubble-one">🌱 <span>Pequenas atitudes</span></div>
+      <div class="hero-bubble bubble-two">💧 <span>Grandes mudanças</span></div>
+    </section>
+
+    <section class="content-section" id="sobre">
+      <div class="section-inner two-columns">
+        <div class="section-heading">
+          <p class="eyebrow">01 — NOSSA IDEIA</p>
+          <h2>Conhecimento que inspira <span>mudanças reais.</span></h2>
+        </div>
+        <article class="glass-panel text-panel">
+          <p>Aero EcoTech é uma plataforma educativa sobre meio ambiente e sustentabilidade. Aqui, a tecnologia se une à natureza para tornar o aprendizado mais visual, interessante e acessível.</p>
+          <p>Nosso objetivo é compartilhar conhecimento e incentivar escolhas conscientes no dia a dia — na escola, em casa e na comunidade.</p>
+          <div class="mini-stat-row">
+            <div><strong>🌎</strong><span>Entender o planeta</span></div>
+            <div><strong>💡</strong><span>Descobrir soluções</span></div>
+            <div><strong>🌿</strong><span>Agir com consciência</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="pilares">
+      <div class="section-inner">
+        <div class="section-heading centered">
+          <p class="eyebrow">02 — NOSSOS PILARES</p>
+          <h2>Um mundo de possibilidades <span>para explorar.</span></h2>
+          <p>Conhecimento, informação e atitudes que ajudam a cuidar do nosso futuro.</p>
+        </div>
+        <div class="pillar-grid">
+          <article class="glass-panel pillar-card"><div class="card-icon">📚</div><h3>Educação ambiental</h3><p>Aprenda sobre ecossistemas, biodiversidade, poluição e os desafios ambientais.</p></article>
+          <article class="glass-panel pillar-card"><div class="card-icon">♻️</div><h3>Sustentabilidade</h3><p>Conheça práticas para reduzir desperdícios e usar recursos com responsabilidade.</p></article>
+          <article class="glass-panel pillar-card"><div class="card-icon">🔎</div><h3>Informação</h3><p>Explore conteúdos e entenda melhor as questões que afetam o planeta.</p></article>
+          <article class="glass-panel pillar-card"><div class="card-icon">🧭</div><h3>Exploração</h3><p>Descubra ambientes naturais, tecnologias e iniciativas sustentáveis.</p></article>
+          <article class="glass-panel pillar-card"><div class="card-icon">🎮</div><h3>Interatividade</h3><p>Aprenda participando de missões, desafios e atividades educativas.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="explorar">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">03 — EXPLORE E APRENDA</p>
+          <h2>Descubra por onde <span>começar.</span></h2>
+          <p>Temas essenciais para compreender os impactos das nossas escolhas.</p>
+        </div>
+        <div class="explore-grid">
+          <article class="glass-panel explore-card"><div class="explore-art water">💧</div><div><span class="tag">RECURSOS NATURAIS</span><h3>Água</h3><p>Entenda a importância da água e como evitar o desperdício.</p></div></article>
+          <article class="glass-panel explore-card"><div class="explore-art energy">☀️</div><div><span class="tag">ENERGIA LIMPA</span><h3>Energia</h3><p>Conheça fontes renováveis e maneiras de economizar energia.</p></div></article>
+          <article class="glass-panel explore-card"><div class="explore-art recycle">♻️</div><div><span class="tag">RESÍDUOS</span><h3>Reciclagem</h3><p>Aprenda a separar materiais e fazer o descarte adequado.</p></div></article>
+          <article class="glass-panel explore-card"><div class="explore-art forest">🌳</div><div><span class="tag">BIODIVERSIDADE</span><h3>Natureza</h3><p>Descubra por que florestas e animais precisam ser protegidos.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section mission-section" id="missao">
+      <div class="section-inner">
+        <article class="glass-panel mission-panel">
+          <p class="eyebrow">04 — SUA VEZ</p>
+          <h2>O futuro não acontece sozinho. <span>Faça parte da mudança.</span></h2>
+          <p>Compartilhe o que aprendeu, converse sobre sustentabilidade e transforme conhecimento em atitudes.</p>
+          <a class="primary-button" href="#inicio">Voltar ao início <span>↑</span></a>
+          <div class="mission-leaves" aria-hidden="true">🌿</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer glass-panel">
+    <a class="brand" href="#inicio"><span class="brand-mark">✦</span> Aero<span>EcoTech</span></a>
+    <p>Aprenda. Explore. Preserve.</p>
+    <small>Projeto educacional de sustentabilidade.</small>
+  </footer>
+
+  <audio id="backgroundMusic" src="trilha.mp3" loop preload="auto"></audio>
+  <script>
+    const music = document.getElementById('backgroundMusic');
+    const musicButton = document.getElementById('musicButton');
+    const musicLabel = document.getElementById('musicLabel');
+
+    musicButton.addEventListener('click', async () => {
+      if (music.paused) {
+        try {
+          await music.play();
+          musicButton.setAttribute('aria-pressed', 'true');
+          musicLabel.textContent = 'Pausar música';
+          musicButton.classList.add('is-playing');
+        } catch (error) {
+          musicLabel.textContent = 'Toque para tentar novamente';
+        }
+      } else {
+        music.pause();
+        musicButton.setAttribute('aria-pressed', 'false');
+        musicLabel.textContent = 'Ativar música';
+        musicButton.classList.remove('is-playing');
+      }
+    });
+  </script>
+</body>
+</html>

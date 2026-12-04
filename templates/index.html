@@ -1,402 +1,144 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AeroEco Building - Pequenas atitudes, grandes transformações para o planeta.">
-    <title>AeroEco Building | Sustentabilidade em ação</title>
-
-    <!-- Conexão com o arquivo CSS -->
-    <link
-        rel="stylesheet"
-        href="{{ url_for('static', filename='css/style.css') }}"
-    >
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087ccB">
+  <meta name="description" content="Aero EcoTech — aprenda, explore e preserve o planeta.">
+  <title>Aero EcoTech | Aprenda. Explore. Preserve.</title>
+  <link rel="stylesheet" href="../static/css/style.css">
 </head>
-
 <body>
+  <!-- Vídeo fixo: fica atrás de todo o conteúdo enquanto a página rola. -->
+  <div class="video-background" aria-hidden="true">
+    <video class="background-video" autoplay muted loop playsinline poster="poster.jpg">
+      <source src="../static/img/background.mp4" type="video/mp4">
+    </video>
+    <div class="video-tint"></div>
+  </div>
 
-<header>
-    <div class="container">
-        <nav>
-            <a href="#inicio" class="logo">AeroEco<span> Building.</span></a>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Aero EcoTech, início">
+      <span class="brand-mark">✦</span> Aero<span>EcoTech</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#pilares">Pilares</a>
+      <a href="#explorar">Explorar</a>
+      <a href="#missao">Missão</a>
+    </nav>
+    <button class="music-button" id="musicButton" type="button" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span id="musicLabel">Ativar música</span>
+    </button>
+  </header>
 
-            <ul class="nav-links">
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#temas">Sustentabilidade</a></li>
-                <li><a href="#dicas">Dicas</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-            </ul>
-
-            <a href="#contato" class="nav-button">Participe ↗</a>
-        </nav>
-    </div>
-</header>
-
-<main>
-
-    <!-- INÍCIO -->
-    <section class="hero" id="inicio">
-        <div class="container hero-grid">
-
-            <div>
-                <p class="eyebrow">SUSTENTABILIDADE EM AÇÃO</p>
-
-                <h1>
-                    Pelo futuro de um
-                    <span class="gradient-text">mundo sustentável.</span>
-                </h1>
-
-                <p class="hero-description">
-                    Descubra como transformar hábitos cotidianos em ações
-                    sustentáveis. Economize recursos, reduza desperdícios
-                    e faça parte da mudança.
-                </p>
-
-                <a href="#temas" class="button button-primary">
-                    Descubra como ↗
-                </a>
-
-                <a href="#sobre" class="button button-secondary">
-                    Conheça o projeto
-                </a>
-            </div>
-
-            <div class="hero-visual">
-                <div class="planet">🌎</div>
-                <div class="floating-label label-one">
-                    🌱 Pequenas mudanças
-                </div>
-                <div class="floating-label label-two">
-                    ♻️ Um planeta melhor
-                </div>
-            </div>
-
-        </div>
+  <main>
+    <section class="screen hero" id="inicio">
+      <div class="hero-copy glass-panel">
+        <p class="eyebrow"><span class="live-dot"></span> UM FUTURO MAIS CONSCIENTE</p>
+        <h1>O planeta é a nossa casa. <span>O futuro está em nossas mãos.</span></h1>
+        <p class="hero-description">Explore ideias, descubra soluções e veja como pequenas atitudes podem criar grandes transformações.</p>
+        <a class="primary-button" href="#sobre">Começar a explorar <span>↓</span></a>
+      </div>
+      <div class="scroll-cue"><span></span> ROLE PARA DESCOBRIR</div>
+      <div class="hero-bubble bubble-one">🌱 <span>Pequenas atitudes</span></div>
+      <div class="hero-bubble bubble-two">💧 <span>Grandes mudanças</span></div>
     </section>
 
-    <!-- SOBRE -->
-    <section class="section about-section" id="sobre">
-        <div class="container about-grid">
-
-            <div>
-                <p class="eyebrow">01 / NOSSA MISSÃO</p>
-
-                <div class="section-heading">
-                    <h2>Cuidar do planeta é uma responsabilidade de todos.</h2>
-                </div>
-
-                <div class="about-text">
-                    <p>
-                        A sustentabilidade é essencial para preservar
-                        os recursos naturais e garantir melhores condições
-                        de vida para as próximas gerações.
-                    </p>
-
-                    <p>
-                        Nosso objetivo é compartilhar informações e
-                        incentivar atitudes conscientes que possam
-                        fazer a diferença no cotidiano.
-                    </p>
-
-                    <div class="about-highlight">
-                        "Não precisamos mudar o mundo de uma vez.
-                        Podemos começar mudando nossos hábitos."
-                    </div>
-                </div>
-            </div>
-
-            <div class="about-visual">🌳</div>
-
+    <section class="content-section" id="sobre">
+      <div class="section-inner two-columns">
+        <div class="section-heading">
+          <p class="eyebrow">01 — NOSSA IDEIA</p>
+          <h2>Conhecimento que inspira <span>mudanças reais.</span></h2>
         </div>
+        <article class="glass-panel text-panel">
+          <p>Aero EcoTech é uma plataforma educativa sobre meio ambiente e sustentabilidade. Aqui, a tecnologia se une à natureza para tornar o aprendizado mais visual, interessante e acessível.</p>
+          <p>Nosso objetivo é compartilhar conhecimento e incentivar escolhas conscientes no dia a dia — na escola, em casa e na comunidade.</p>
+          <div class="mini-stat-row">
+            <div><strong>🌎</strong><span>Entender o planeta</span></div>
+            <div><strong>💡</strong><span>Descobrir soluções</span></div>
+            <div><strong>🌿</strong><span>Agir com consciência</span></div>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- TEMAS DE SUSTENTABILIDADE -->
-    <section class="section" id="temas">
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">02 / CONHECIMENTO</p>
-
-                <h2>
-                    Descubra maneiras de
-                    <span class="gradient-text">cuidar do planeta.</span>
-                </h2>
-
-                <p class="section-description">
-                    Conheça diferentes áreas da sustentabilidade e aprenda
-                    como contribuir em cada uma delas.
-                </p>
-            </div>
-
-            <div class="topics-grid">
-
-                <article class="topic-card">
-                    <div class="topic-icon">♻️</div>
-                    <h3>Reciclagem</h3>
-                    <p>
-                        Aprenda a separar resíduos, identificar materiais
-                        recicláveis e fazer o descarte correto.
-                    </p>
-                    <a href="#reciclagem" class="topic-link">
-                        Aprender mais ↗
-                    </a>
-                </article>
-
-                <article class="topic-card">
-                    <div class="topic-icon">💧</div>
-                    <h3>Economia de água</h3>
-                    <p>
-                        Descubra como evitar desperdícios e utilizar
-                        a água de maneira consciente.
-                    </p>
-                    <a href="#agua" class="topic-link">
-                        Aprender mais ↗
-                    </a>
-                </article>
-
-                <article class="topic-card">
-                    <div class="topic-icon">⚡</div>
-                    <h3>Energia sustentável</h3>
-                    <p>
-                        Conheça formas de economizar eletricidade
-                        e fontes renováveis de energia.
-                    </p>
-                    <a href="#energia" class="topic-link">
-                        Aprender mais ↗
-                    </a>
-                </article>
-
-                <article class="topic-card">
-                    <div class="topic-icon">🌿</div>
-                    <h3>Consumo consciente</h3>
-                    <p>
-                        Repense suas compras, evite desperdícios
-                        e dê preferência a produtos duráveis.
-                    </p>
-                    <a href="#dicas" class="topic-link">
-                        Aprender mais ↗
-                    </a>
-                </article>
-
-                <article class="topic-card">
-                    <div class="topic-icon">🌳</div>
-                    <h3>Preservação ambiental</h3>
-                    <p>
-                        Entenda a importância das florestas,
-                        da biodiversidade e dos ecossistemas.
-                    </p>
-                    <a href="#projetos" class="topic-link">
-                        Aprender mais ↗
-                    </a>
-                </article>
-
-                <article class="topic-card">
-                    <div class="topic-icon">🚲</div>
-                    <h3>Mobilidade sustentável</h3>
-                    <p>
-                        Conheça alternativas de transporte que ajudam
-                        a reduzir impactos ambientais.
-                    </p>
-                    <a href="#dicas" class="topic-link">
-                        Aprender mais ↗
-                    </a>
-                </article>
-
-            </div>
+    <section class="content-section" id="pilares">
+      <div class="section-inner">
+        <div class="section-heading centered">
+          <p class="eyebrow">02 — NOSSOS PILARES</p>
+          <h2>Um mundo de possibilidades <span>para explorar.</span></h2>
+          <p>Conhecimento, informação e atitudes que ajudam a cuidar do nosso futuro.</p>
         </div>
+        <div class="pillar-grid">
+          <article class="glass-panel pillar-card"><div class="card-icon">📚</div><h3>Educação ambiental</h3><p>Aprenda sobre ecossistemas, biodiversidade, poluição e os desafios ambientais.</p></article>
+          <article class="glass-panel pillar-card"><div class="card-icon">♻️</div><h3>Sustentabilidade</h3><p>Conheça práticas para reduzir desperdícios e usar recursos com responsabilidade.</p></article>
+          <article class="glass-panel pillar-card"><div class="card-icon">🔎</div><h3>Informação</h3><p>Explore conteúdos e entenda melhor as questões que afetam o planeta.</p></article>
+          <article class="glass-panel pillar-card"><div class="card-icon">🧭</div><h3>Exploração</h3><p>Descubra ambientes naturais, tecnologias e iniciativas sustentáveis.</p></article>
+          <article class="glass-panel pillar-card"><div class="card-icon">🎮</div><h3>Interatividade</h3><p>Aprenda participando de missões, desafios e atividades educativas.</p></article>
+        </div>
+      </div>
     </section>
 
-    <!-- DICAS -->
-    <section class="section tips-section" id="dicas">
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">03 / ATITUDES DO DIA A DIA</p>
-
-                <h2>
-                    Comece hoje. Faça a
-                    <span class="gradient-text">diferença.</span>
-                </h2>
-
-                <p class="section-description">
-                    Algumas atitudes simples que podem ajudar
-                    a construir um cotidiano mais sustentável.
-                </p>
-            </div>
-
-            <div class="tips-grid">
-
-                <article class="tip" id="reciclagem">
-                    <span class="tip-number">01</span>
-                    <div>
-                        <h3>Separe os resíduos</h3>
-                        <p>
-                            Separe papel, plástico, metal e vidro.
-                            Confira as regras da coleta seletiva da sua região.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="tip" id="agua">
-                    <span class="tip-number">02</span>
-                    <div>
-                        <h3>Evite desperdício de água</h3>
-                        <p>
-                            Feche a torneira quando não estiver utilizando
-                            água e conserte vazamentos.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="tip" id="energia">
-                    <span class="tip-number">03</span>
-                    <div>
-                        <h3>Economize eletricidade</h3>
-                        <p>
-                            Apague as luzes de ambientes vazios
-                            e aproveite a iluminação natural.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="tip">
-                    <span class="tip-number">04</span>
-                    <div>
-                        <h3>Evite descartáveis</h3>
-                        <p>
-                            Utilize garrafas reutilizáveis,
-                            sacolas duráveis e recipientes próprios.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="tip">
-                    <span class="tip-number">05</span>
-                    <div>
-                        <h3>Repense suas compras</h3>
-                        <p>
-                            Compre apenas o necessário e procure
-                            produtos que tenham maior durabilidade.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="tip">
-                    <span class="tip-number">06</span>
-                    <div>
-                        <h3>Escolha transportes alternativos</h3>
-                        <p>
-                            Quando possível e seguro, caminhe,
-                            pedale ou utilize transporte coletivo.
-                        </p>
-                    </div>
-                </article>
-
-            </div>
+    <section class="content-section" id="explorar">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">03 — EXPLORE E APRENDA</p>
+          <h2>Descubra por onde <span>começar.</span></h2>
+          <p>Temas essenciais para compreender os impactos das nossas escolhas.</p>
         </div>
+        <div class="explore-grid">
+          <article class="glass-panel explore-card"><div class="explore-art water">💧</div><div><span class="tag">RECURSOS NATURAIS</span><h3>Água</h3><p>Entenda a importância da água e como evitar o desperdício.</p></div></article>
+          <article class="glass-panel explore-card"><div class="explore-art energy">☀️</div><div><span class="tag">ENERGIA LIMPA</span><h3>Energia</h3><p>Conheça fontes renováveis e maneiras de economizar energia.</p></div></article>
+          <article class="glass-panel explore-card"><div class="explore-art recycle">♻️</div><div><span class="tag">RESÍDUOS</span><h3>Reciclagem</h3><p>Aprenda a separar materiais e fazer o descarte adequado.</p></div></article>
+          <article class="glass-panel explore-card"><div class="explore-art forest">🌳</div><div><span class="tag">BIODIVERSIDADE</span><h3>Natureza</h3><p>Descubra por que florestas e animais precisam ser protegidos.</p></div></article>
+        </div>
+      </div>
     </section>
 
-    <!-- PROJETOS -->
-    <section class="section" id="projetos">
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">04 / INICIATIVAS</p>
-
-                <h2>
-                    Ideias que podem transformar
-                    <span class="gradient-text">o futuro.</span>
-                </h2>
-
-                <p class="section-description">
-                    Conheça algumas iniciativas que podem ser desenvolvidas
-                    em escolas, comunidades e cidades.
-                </p>
-            </div>
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-                    <div class="project-art">🌱</div>
-                    <div class="project-body">
-                        <h3>Horta comunitária</h3>
-                        <p>
-                            Incentivar o cultivo de alimentos,
-                            o contato com a natureza e a educação ambiental.
-                        </p>
-                        <span class="project-tag">BIODIVERSIDADE</span>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-art">♻️</div>
-                    <div class="project-body">
-                        <h3>Coleta seletiva</h3>
-                        <p>
-                            Organizar pontos de coleta e campanhas
-                            de conscientização sobre reciclagem.
-                        </p>
-                        <span class="project-tag">RECICLAGEM</span>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-art">☀️</div>
-                    <div class="project-body">
-                        <h3>Energia renovável</h3>
-                        <p>
-                            Divulgar o funcionamento e os benefícios
-                            das fontes renováveis de energia.
-                        </p>
-                        <span class="project-tag">ENERGIA LIMPA</span>
-                    </div>
-                </article>
-
-            </div>
-        </div>
+    <section class="content-section mission-section" id="missao">
+      <div class="section-inner">
+        <article class="glass-panel mission-panel">
+          <p class="eyebrow">04 — SUA VEZ</p>
+          <h2>O futuro não acontece sozinho. <span>Faça parte da mudança.</span></h2>
+          <p>Compartilhe o que aprendeu, converse sobre sustentabilidade e transforme conhecimento em atitudes.</p>
+          <a class="primary-button" href="#inicio">Voltar ao início <span>↑</span></a>
+          <div class="mission-leaves" aria-hidden="true">🌿</div>
+        </article>
+      </div>
     </section>
+  </main>
 
-    <!-- CONTATO -->
-    <section class="section" id="contato">
-        <div class="container">
+  <footer class="footer glass-panel">
+    <a class="brand" href="#inicio"><span class="brand-mark">✦</span> Aero<span>EcoTech</span></a>
+    <p>Aprenda. Explore. Preserve.</p>
+    <small>Projeto educacional de sustentabilidade.</small>
+  </footer>
 
-            <div class="contact-panel">
-                <p class="eyebrow">05 / FAÇA PARTE</p>
+  <audio id="backgroundMusic" src="../static/img/trilha.mp3" loop preload="auto"></audio>
+  <script>
+    const music = document.getElementById('backgroundMusic');
+    const musicButton = document.getElementById('musicButton');
+    const musicLabel = document.getElementById('musicLabel');
 
-                <h2>
-                    O planeta precisa de
-                    <span class="gradient-text">boas ideias.</span>
-                </h2>
-
-                <p>
-                    Compartilhe conhecimento, incentive mudanças
-                    e participe da construção de um futuro mais sustentável.
-                </p>
-
-                <a href="#inicio" class="button button-primary">
-                    Começar agora ↑
-                </a>
-            </div>
-
-        </div>
-    </section>
-
-</main>
-
-<!-- RODAPÉ -->
-<footer>
-    <div class="container footer-content">
-
-        <a href="#inicio" class="logo">
-            AeroEco<span> Building.</span>
-        </a>
-
-        <p>Pequenas atitudes. Grandes transformações.</p>
-
-        <p>© 2026 AeroEco Building. Projeto educacional.</p>
-
-    </div>
-</footer>
-
+    musicButton.addEventListener('click', async () => {
+      if (music.paused) {
+        try {
+          await music.play();
+          musicButton.setAttribute('aria-pressed', 'true');
+          musicLabel.textContent = 'Pausar música';
+          musicButton.classList.add('is-playing');
+        } catch (error) {
+          musicLabel.textContent = 'Toque para tentar novamente';
+        }
+      } else {
+        music.pause();
+        musicButton.setAttribute('aria-pressed', 'false');
+        musicLabel.textContent = 'Ativar música';
+        musicButton.classList.remove('is-playing');
+      }
+    });
+  </script>
 </body>
 </html>
